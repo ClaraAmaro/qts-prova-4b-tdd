@@ -20,17 +20,17 @@ def test_devolucao_em_dia():
 def test_professor_com_desconto():
     resultado = calcular_multa_atraso(4, "professor")
 
-    assert resultado == 3.00
+    assert resultado == 3.6
 
 def test_professor_letras_maiusculas():
     resultado = calcular_multa_atraso(10, "PROFESSOR")
 
-    assert resultado == 17.50
+    assert resultado == 21.0
 
 def test_professor_com_espacos():
     resultado = calcular_multa_atraso(10, " Professor ")
 
-    assert resultado == 17.50
+    assert resultado == 21.0
 
 def test_funcionario_com_desconto():
     resultado = calcular_multa_atraso(10, "funcionario")

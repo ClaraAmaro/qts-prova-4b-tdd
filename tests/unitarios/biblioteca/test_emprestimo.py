@@ -10,6 +10,7 @@
 #          (Fase Novo Green) e refatore com dicionario (Fase Novo Refactor).
 # ==============================================================================
 
+from app.biblioteca.emprestimo import calcular_multa_atraso
 
 def test_devolucao_em_dia():
     resultado = calcular_multa_atraso(0)

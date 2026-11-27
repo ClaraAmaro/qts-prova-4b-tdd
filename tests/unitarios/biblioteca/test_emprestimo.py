@@ -10,3 +10,8 @@
 #          (Fase Novo Green) e refatore com dicionario (Fase Novo Refactor).
 # ==============================================================================
 
+
+def test_devolucao_em_dia():
+    resultado = calcular_multa_atraso(0)
+
+    assert resultado == 0.0
